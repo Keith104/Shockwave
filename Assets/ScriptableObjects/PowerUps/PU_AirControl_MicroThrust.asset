@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ba79963e75a39b48a3b4946af79fe1d, type: 3}
+  m_Name: PU_AirControl_MicroThrust
+  m_EditorClassIdentifier: Assembly-CSharp::PowerUpDefinition
+  id: PU_AirControl_MicroThrust
+  displayName: Micro-Thrusters (Air Control)
+  description: Adds limited WASD control while airborne.
+  randomWeight: 0.9
+  worldModelPrefab: {fileID: 2842481597506756641, guid: 66bef5fa6a4dd774284933f92028f87f,
+    type: 3}
+  stackable: 0
+  maxStacks: 1
+  category: 0
+  grantWASD: 1
+  addAccel: 6
+  addMaxSpeed: 0.5
+  airControlFactor: 0.65
+  cooldownMultiplier: 1
+  radiusMultiplier: 1
+  forceMultiplier: 1
+  stickyBoots: 0
+  groundedDragAdd: 0

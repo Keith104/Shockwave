@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ba79963e75a39b48a3b4946af79fe1d, type: 3}
+  m_Name: PU_ChargedBlast
+  m_EditorClassIdentifier: Assembly-CSharp::PowerUpDefinition
+  id: PU_ChargedBlast
+  displayName: Charge Coil
+  description: Hold to charge the shockwave for bigger radius/force but longer cooldown.
+  randomWeight: 0.6
+  worldModelPrefab: {fileID: 5225455176718880169, guid: 59fd80584945fc7448940995b97dab30,
+    type: 3}
+  stackable: 0
+  maxStacks: 1
+  category: 1
+  grantWASD: 0
+  addAccel: 0
+  addMaxSpeed: 0
+  airControlFactor: -1
+  cooldownMultiplier: 1.25
+  radiusMultiplier: 1.2
+  forceMultiplier: 1.2
+  stickyBoots: 0
+  groundedDragAdd: 0
