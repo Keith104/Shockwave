@@ -58,5 +58,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 013e4906be8af9f43b6e2eb0ac5ae62f, type: 2}
   - {fileID: 11400000, guid: c08d6defb54c0054780bf6f292cc0f4f, type: 2}
   - {fileID: 11400000, guid: 0658b19514daf224899b7329bf7ab572, type: 2}
-  spawnChancePerPoint: 0.15
+  spawnChancePerPoint: 0.25
   maxSpawns: 2

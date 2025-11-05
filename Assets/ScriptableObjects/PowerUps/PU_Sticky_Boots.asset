@@ -30,4 +30,4 @@ MonoBehaviour:
   radiusMultiplier: 1
   forceMultiplier: 1
   stickyBoots: 1
-  groundedDragAdd: 2
+  groundedDragAdd: 0.5

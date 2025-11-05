@@ -388,4 +388,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WasdMover
   accel: 25
   maxSpeed: 7.5
-  airControlFactor: 0.5
+  airControlFactor: 0

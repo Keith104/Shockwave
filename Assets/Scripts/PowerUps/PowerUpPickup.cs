@@ -47,6 +47,7 @@ public class PowerUpPickup : MonoBehaviour
         {
             if (pickupFx) Instantiate(pickupFx, transform.position, Quaternion.identity);
             if (pickupClip) Play3DClipAtPoint(pickupClip, transform.position, volume);
+            PowerUpEvents.Raise(definition);
             Destroy(gameObject);
         }
     }
